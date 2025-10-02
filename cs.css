@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+  overflow: hidden;
+}
+.slideshow-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.slide {
+  width: 200px;
+  height: 200px;
+  margin: 0 10px;
+  border-radius: 10px;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+  position: absolute;
+  opacity: 0.7;
+}
+.slide.left {
+  transform: translateX(-250px) scale(0.8);
+}
+.slide.center {
+  width: 400px;
+  height: 300px;
+  transform: translateX(0) scale(1);
+  z-index: 2;
+  opacity: 1;
+}
+.slide.right {
+  transform: translateX(250px) scale(0.8);
+}
+.slide1 {
+  background-color: #ff6b6b;
+}
+.slide2 {
+  background-color: #4ecdc4;
+}
+.slide3 {
+  background-color: #45b7d1;
+}
+.dots {
+  text-align: center;
+  padding: 10px;
+  position: absolute;
+  bottom: 100;
+  width: 100%;
+  z-index: 3; /* Đảm bảo dots ở trên các slide */
+}
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.dot.active {
+  background-color: #717171;
+}
